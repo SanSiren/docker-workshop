@@ -7,5 +7,5 @@
 ## 3. Build and run your own image
 
 ## useful links
-* [Official Documentation | https://www.docker.com/]
-* [Docker Hub | https://hub.docker.com/]
+* https://www.docker.com/
+* https://hub.docker.com/
