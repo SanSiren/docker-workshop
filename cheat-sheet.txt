@@ -1,0 +1,13 @@
+docker build -t codedex .
+
+docker run -it --name codedex codedex
+docker run -d --name codedex codedex
+docker run -d -p 81:80 --name codedex codedex
+
+docker exec -it codedex /bin/bash
+
+docker rm codedex
+
+docker image rm codedex
+
+docker logs -f codedex
